@@ -1,0 +1,20 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+Uploads/
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+*.pem
+
+# IDE
+.vs/
+.vscode/
+.idea/
